@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fbf5ff" />
+  <title>GymLog — Catatan Gym, Jadwal & Kalori</title>
+  <meta name="claude:search" content="Aplikasi web pencatat gym dengan tab Hari Ini, Latihan, Jadwal, Kalori, dan Data. Pengguna mencatat set, repetisi, dan beban, mengatur jadwal latihan berputar atau mingguan, serta mengetik makanan untuk menghitung kalori dan makro. Tampilan terang pastel dengan gradasi pink, ungu, dan biru dan navigasi bawah seperti aplikasi ponsel; mirip workout tracker dan calorie counter." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">GL</span><b>GymLog</b></div>
+    <div id="today-label" class="muted small"></div>
+  </header>
+
+  <main id="view"></main>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="today"><span class="ic">🏠</span><span>Hari Ini</span></button>
+    <button data-tab="workout"><span class="ic">📝</span><span>Latihan</span></button>
+    <button data-tab="plan"><span class="ic">📅</span><span>Jadwal</span></button>
+    <button data-tab="food"><span class="ic">🍽️</span><span>Kalori</span></button>
+    <button data-tab="settings"><span class="ic">⚙️</span><span>Data</span></button>
+  </nav>
+
+  <div id="toast" class="toast"></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

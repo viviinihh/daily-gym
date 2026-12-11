@@ -1,0 +1,13 @@
+{
+  "name": "gymlog",
+  "version": "1.0.0",
+  "description": "Catatan gym, jadwal latihan, dan penghitung kalori dari teks",
+  "private": true,
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./ --no-source-maps"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
